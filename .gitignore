@@ -1,0 +1,7 @@
+# Never commit the data or any credentials
+*.csv
+*.csv.gz
+*.zip
+*token*
+config.toml
+.env
